@@ -1,0 +1,16 @@
+body{
+    background:#f5f7fa;
+}
+
+header{
+    padding:40px;
+}
+
+img{
+    max-height:400px;
+    object-fit:cover;
+}
+
+.btn-primary{
+    padding:12px 30px;
+}
